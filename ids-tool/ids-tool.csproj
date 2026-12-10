@@ -13,9 +13,9 @@
 		<PackageIcon>icon.png</PackageIcon>
 		<PackageTags>IDS, buildingSmart</PackageTags>
 		<!-- Keep the tool's assembly and file versions aligned with ids-lib. -->
-		<AssemblyVersion>1.0.124</AssemblyVersion>
+		<AssemblyVersion>1.0.126</AssemblyVersion>
 		<FileVersion>$(AssemblyVersion)</FileVersion>
-		<Version>1.0.125</Version>
+		<Version>$(AssemblyVersion)</Version>
 		<RepositoryUrl>https://github.com/buildingSMART/IDS-Audit-tool.git</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageReleaseNotes>Added .NET 10 support while retaining .NET 8 support.</PackageReleaseNotes>
